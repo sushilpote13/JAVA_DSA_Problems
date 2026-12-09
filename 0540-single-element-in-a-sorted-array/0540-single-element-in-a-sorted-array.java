@@ -1,16 +1,34 @@
+
 class Solution {
     public int singleNonDuplicate(int[] nums) {
-        int n = nums.length;
-        int st = 0, en = n - 1;
-        while (st < en) {
-            int mid = st + (en - st) / 2;
-            if (mid % 2 == 1)
-                mid -= 1;
-            if (nums[mid] == nums[mid + 1])
-                st = mid + 2;
-            else
-                en = mid;
+        int low = 0;
+        int high = nums.length - 1;
+
+        while (low < high) {
+            int mid = low + (high - low) / 2;
+
+            if (mid % 2 == 0) {
+
+                if (nums[mid] == nums[mid + 1]) {
+                    // Pair is correct, single is on right
+                    low = mid + 2;
+                } else {
+                    // Pair is broken, single is on left
+                    high = mid;
+                }
+
+            } else {
+
+                if (nums[mid] == nums[mid - 1]) {
+                    // Pair is correct, single is on right
+                    low = mid + 1;
+                } else {
+                    // Pair is broken, single is on left
+                    high = mid - 1;
+                }
+            }
         }
-        return nums[st];
+
+        return nums[low];
     }
 }
