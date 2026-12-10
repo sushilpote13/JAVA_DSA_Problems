@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0040-combination-sum-ii/) | Medium |
 | [0051-n-queens](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0051-n-queens/) | Hard |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0088-merge-sorted-array](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0090-subsets-ii/) | Medium |
@@ -77,6 +78,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0162-find-peak-element) |
 | [0300-longest-increasing-subsequence](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0300-longest-increasing-subsequence/) | Medium |
