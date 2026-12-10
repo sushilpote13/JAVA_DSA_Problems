@@ -1,23 +1,21 @@
 
 class Solution(object):
     def search(self, nums, target):
-        low = 0
-        high = len(nums) - 1
+        low, high = 0, len(nums) - 1
 
         while low <= high:
-            mid = low + (high - low) // 2
+            mid = (low + high) // 2
 
             if nums[mid] == target:
                 return True
 
-            # Duplicates make it difficult to identify
-            # which half is sorted
-            if nums[low] == nums[mid] == nums[high]:
+            # Cannot determine which half is sorted
+            if nums[low] == nums[mid]:
                 low += 1
-                high -= 1
+                continue
 
             # Left half is sorted
-            elif nums[low] <= nums[mid]:
+            if nums[low] < nums[mid]:
                 if nums[low] <= target < nums[mid]:
                     high = mid - 1
                 else:
