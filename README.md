@@ -126,6 +126,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0040-combination-sum-ii/) | Medium |
@@ -140,6 +141,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0014-longest-common-prefix/) | Easy |
+| [0022-generate-parentheses](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0076-minimum-window-substring) |
@@ -166,6 +168,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0022-generate-parentheses) |
 | [0044-wildcard-matching](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0072-edit-distance/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0096-unique-binary-search-trees/) | Medium |
@@ -772,4 +775,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1248-count-number-of-nice-subarrays](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1732-find-the-highest-altitude](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/1732-find-the-highest-altitude/) | Easy |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
