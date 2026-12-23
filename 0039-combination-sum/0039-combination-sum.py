@@ -3,25 +3,29 @@ class Solution(object):
         result = []
         curr = []
 
-        def generateList(index, sum):
+        def generateList(index, target):
 
-            # Base condition
-            if sum == target:
+            # Target achieved
+            if target == 0:
                 result.append(curr[:])
                 return
 
-            if index == len(candidates) or sum > target:
+            # No more candidates
+            if index == len(candidates):
                 return
 
-            # Don't choose the current number
-            generateList(index + 1, sum)
+            # Skip current candidate
+            generateList(index + 1, target)
 
-            # Choose the current number
-            curr.append(candidates[index])
-            generateList(index, sum + candidates[index])
+            # Choose current candidate
+            if candidates[index] <= target:
+                curr.append(candidates[index])
 
-            # Backtrack
-            curr.pop()
+                # Same index because repetition is allowed
+                generateList(index, target - candidates[index])
 
-        generateList(0, 0)
+                # Backtrack
+                curr.pop()
+
+        generateList(0, target)
         return result
