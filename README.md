@@ -599,6 +599,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Algorithm X
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/main/0052-n-queens-ii/) | Hard |
 ## Quickselect
 |  |
