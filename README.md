@@ -786,4 +786,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0022-generate-parentheses) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/sushilpote13/JAVA_DSA_Problems/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
